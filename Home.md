@@ -17,7 +17,7 @@ The traverser functions return an iterator-object that contains the functions ne
 When calling next you will iterate to the next slot, but return the value of the slot you iterated from, so if you change direction the new value will be the same as the one you just recently recieved.
 
 
-In order to skip seeing the same value twice, when changing between comming and recent value, you should create a wrapper function that performs the extra steps needed, in order for a smoother transition.
+In order to skip seeing the same value twice, when changing between comming and recent values, you should create a wrapper function that performs the extra steps needed, in order for a smoother transition.
 
 
 ### 1. Create the direction you are iterating
@@ -28,7 +28,9 @@ In order to skip seeing the same value twice, when changing between comming and 
 
 ``` 
 
-function next() {if(!iter.atEnd) {
+function next() {
+
+    if(!iter.atEnd) {
        if(!forward) {
            iter.next()
            forward = true
