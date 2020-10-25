@@ -40,10 +40,8 @@ function next() {if(!iter.atEnd) {
    }
  }
 ```
-
-```
-
 ### 3. Create the new prev() function for smoother traversal
+```
 
 function prev() {
    if(!iter.atStart) {
