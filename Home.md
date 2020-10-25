@@ -17,36 +17,49 @@ The traverser functions return an iterator-object that contains the functions ne
 When calling next you will iterate to the next slot, but return the value of the slot you iterated from, so if you change direction the new value will be the same as the one you just recently recieved.
 
 
-//DOCS
-
-
-//If you are familliar with list iterators in java, it works mostly the same way.
-//Your returnvalue will always be at the previous iteration of where you are actually at
-
-// function prev() {
-//   if(!iter.atStart) {
-//       if(forward ) {
-//           iter.prev()
-//           forward = false
-//       }
-//       h1.textContent = iter.prev()
-//   }
-// }
-
-// function next() {
-    
-//   if(!iter.atEnd) {
-//       if(!forward) {
-//           iter.next()
-//           forward = true
-//       }
-//       h1.textContent = iter.next()
-//   }
-// }
-
 In order to skip seeing the same value twice, when changing between comming and recent value, you should create a wrapper function that performs the extra steps needed, in order for a smoother transition.
 
-``
+
+### 1. Create the direction you are iterating
+
+`let forward = iter.atStart`
+
+### 2. Create the new next() function for smoother traversal
+
+``` 
+
+function next() {if(!iter.atEnd) {
+       if(!forward) {
+           iter.next()
+           forward = true
+       }
+       
+       //This is where you call next to recieve the value
+
+       console.log(iter.next())
+   }
+ }
+```
+
+```
+
+### 3. Create the new prev() function for smoother traversal
+
+function prev() {
+   if(!iter.atStart) {
+       if(forward ) {
+           iter.prev()
+           forward = false
+       }
+       
+       //Instead of logging the value, example of other usage
+
+       document.querySelector('some element').textContent = iter.prev()
+   }
+ }
+```
+
+
 
 
 
