@@ -54,7 +54,7 @@ function prev() {
        
        //Instead of logging the value, example of other usage
 
-       document.querySelector('some element').textContent = iter.prev()
+       document.querySelector('#someElement').textContent = iter.prev()
    }
  }
 ```
