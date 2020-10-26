@@ -16,15 +16,16 @@ The traverser functions return an iterator-object that contains the functions ne
 
 When calling next you will iterate to the next slot, but return the value of the slot you iterated from, so if you change direction the new value will be the same as the one you just recently recieved.
 
+### Improved usage
 
 In order to skip seeing the same value twice, when changing between comming and recent values, you should create a wrapper function that performs the extra steps needed, in order for a smoother transition.
 
 
-### 1. Create the direction you are iterating
+**1. Create a boolean for tracking wich direction you are currently iterating trough.**
 
 `let forward = iter.atStart`
 
-### 2. Create the new next() function for smoother traversal
+**2. Create the new next() function for smoother traversal**
 
 ``` 
 
@@ -42,7 +43,7 @@ function next() {
    }
  }
 ```
-### 3. Create the new prev() function for smoother traversal
+**3. Create the new prev() function for smoother traversal**
 ```
 
 function prev() {
