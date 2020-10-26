@@ -4,7 +4,7 @@ The module contains a traverser function that extend the Array.prototype, so it 
 
 `let iter = [1,2,3,4].traverser()`
 
-The traverser functions return an iterator-object that contains the functions next and prev, and the boolean properties atStart and atEnd.
+The traverser functions return an iterator-object that contains the functions **_next_** and **_prev_**, and the boolean properties _atStart_ and _atEnd_.
 
 `iter.next() // 1`
 
