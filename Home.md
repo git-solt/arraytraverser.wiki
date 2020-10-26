@@ -1,4 +1,4 @@
-# Getting started
+# Usage
 
 The module contains a traverser function that extend the Array.prototype, so it will be available directly on your array.
 
