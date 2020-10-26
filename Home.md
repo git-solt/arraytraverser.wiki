@@ -14,7 +14,7 @@ The traverser functions return an iterator-object that contains the functions **
 
 `iter.prev() // 1`
 
-When calling next you will iterate to the next slot, but return the value of the slot you iterated from, so if you change direction the new value will be the same as the one you just recently recieved.
+When calling next you will iterate to the next slot, but return the value of the slot you iterated from. This means that you are in the first slot when instantiating the iterator, but you will have to iterate to the next slot to recive the value from the first slot. This also means that if you change direction, the new value will be the same as the one you just recently recieved, as shown in the snippets above.
 
 ### Improved usage
 
