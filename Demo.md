@@ -1,6 +1,6 @@
-###### Simple demo app for usage ![preview](https://i.ibb.co/3NwCSmf/Hnet-image.gif)
+###### Simple demo app for usage 
 
-
+[Final output](https://i.ibb.co/3NwCSmf/Hnet-image.gif)
 
 
 ![](https://i.ibb.co/g92j8vV/part1.png)
@@ -13,4 +13,3 @@
 
 ![](https://i.ibb.co/8dN9bxt/part5.png)
 
-[Final output](https://i.ibb.co/3NwCSmf/Hnet-image.gif)
